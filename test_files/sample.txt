@@ -1,0 +1,3 @@
+This is a sample text file for translation testing.
+It contains simple English sentences that should be translated to Ukrainian.
+The structure is plain text, so only the content needs translation.
