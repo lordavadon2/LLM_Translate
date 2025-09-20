@@ -110,13 +110,13 @@ def main():
     # Load environment variables
     load_dotenv()
     
-    model = os.getenv("MODEL")
+    model = os.getenv("LLM_MODEL")
     if not model:
-        raise ValueError("MODEL not set in .env file")
+        raise ValueError("LLM_MODEL not set in .env file")
     
-    api_key = os.getenv("OPENAI_API_KEY")
+    api_key = os.getenv("LLM_API_KEY")
     if not api_key:
-        raise ValueError("OPENAI_API_KEY not set in .env file")
+        raise ValueError("LLM_API_KEY not set in .env file")
     
     print(f"Model: {model}")
     print(f"Input path: {args.input_path}")
